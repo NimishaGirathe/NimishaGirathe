@@ -1,11 +1,11 @@
 # About Me
 
-🔭 **Working on:** AI-powered workflow automation, SQL analytics & BI dashboards
-🤝 **Collaborate on:** Open-source data & analytics projects
-⚡ **Happy to chat about:** Career growth in Business & Data Analytics
-🌱 **Currently learning:** Retrieval-Augmented Generation (RAG) & AI agents
-💬 **Ask me about:** Business analysis, data storytelling & badminton
-🎨 **Off the clock:** Love spotting patterns in data, but swap algorithms for acrylic paint and DIY tools when I step away from the screen.
+* **Working on:** AI-powered workflow automation, SQL analytics & BI dashboards
+* **Collaborate on:** Open-source data & analytics projects
+* **Happy to chat about:** Career growth in Business & Data Analytics
+* **Currently learning:** Retrieval-Augmented Generation (RAG) & AI agents
+* **Ask me about:** Business analysis, data storytelling & badminton
+* **Off the clock:** Love spotting patterns in data, but swap algorithms for acrylic paint and DIY tools when I step away from the screen.
 
 
 ## 🌐 Socials:
